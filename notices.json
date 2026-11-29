@@ -1,18 +1,18 @@
 [
   {
-    "id": "2026-11-28_TCL",
+    "id": "2026-11-30_INTERPOL",
     "icon": "info",
     "content": {
-      "zh": ["2026-11-28 東涌綫來往東涌及欣澳列車服務提早完結"],
-      "en": ["2026-11-28 Train service between Tung Chung and Sunny Bay ends earlier"]
+      "zh": ["2026-11-30 為配合國際刑警組織第 94 屆全體大會而實施的特別交通及運輸安排"],
+      "en": ["2026-11-30 Special Traffic and Transport Arrangements for the 94th INTERPOL General Assembly"]
     },
     "link": {
-      "zh": "https://tnews.mtr.com.hk/alert/tsi_simpletxt_title_tc.html?type=general",
-      "en": "https://tnews.mtr.com.hk/alert/tsi_simpletxt_title.html?type=general"
+      "zh": "https://www.td.gov.hk/filemanager/en/content_13/TDN_%20Interpol%202026_chi_revised.pdf",
+      "en": "https://www.td.gov.hk/filemanager/en/content_13/TDN_%20Interpol%202026_eng.pdf"
     },
-    "startDate": "2026-11-23T00:00:00.000Z",
-    "endDate": "2026-11-28T18:59:59.000Z",
-    "url": "https://www.mtr.com.hk/archive/corporate/ch/press_release/PR-26-069-C.pdf",
+    "startDate": "2026-11-29T00:00:00.000Z",
+    "endDate": "2026-12-03T15:59:59.000Z",
+    "url": "https://www.td.gov.hk/tc/traffic_notices/index_id_90032.html",
     "probability": 1,
     "enableLinkInIos": true,
     "isShown": true
@@ -32,27 +32,6 @@
     "endDate": "2099-12-31T15:59:59.000Z",
     "url": "https://clic.org.hk/zh/topics/sexual_offences/I_Non-consensual_Sexual_Offences",
     "probability": 0.5,
-    "enableLinkInIos": true,
-    "isShown": true
-  },
-  {
-    "id": "2026-10-05_KaiTakHospital",
-    "icon": "info",
-    "content": {
-      "zh": [
-        "啟德醫院交通及公共運輸安排"
-      ],
-      "en": [
-        "Traffic and Public Transport Arrangements for Kai Tak Hospital"
-      ]
-    },
-    "link": {
-      "zh": "https://www.td.gov.hk/filemanager/en/content_13/WCO/kaitakhospital_tc.pdf",
-      "en": "https://www.td.gov.hk/filemanager/en/content_13/WCO/kaitakhospital_eng.pdf"
-    },
-    "startDate": "2026-09-30T17:00:00.000Z",
-    "endDate": "2026-10-31T15:59:59.000Z",
-    "url": "https://www.td.gov.hk/tc/traffic_notices/index_id_88955.html",
     "enableLinkInIos": true,
     "isShown": true
   },
