@@ -4,7 +4,7 @@
     "icon": "info",
     "content": {
       "zh": ["2026-12-22 九巴及龍運冬至﹑平安夜及除夕下午繁忙時間服務安排"],
-      "en": ["2026-12-22 KMB & LWB Afternoon Peak Service Arrangement for Winter Solstice, Christmas Eve & New Year Eve 2026"]
+      "en": ["2026-12-22 KMB & LWB Afternoon Peak Service Arrangement for Winter Solstice, Christmas Eve & New Year Eve"]
     },
     "link": {
       "zh": "https://kmb.hk/storage/files/乘客通告︰冬至及平安夜特別服務安排_261222.pdf",
@@ -22,7 +22,7 @@
     "icon": "info",
     "content": {
       "zh": ["2026-12-22 城巴冬至﹑平安夜及除夕下午繁忙時間服務安排"],
-      "en": ["2026-12-22 CTB Afternoon Peak Service Arrangement for Winter Solstice, Christmas Eve & New Year Eve 2026"]
+      "en": ["2026-12-22 CTB Afternoon Peak Service Arrangement for Winter Solstice, Christmas Eve & New Year Eve"]
     },
     "link": {
       "zh": "https://www.citybus.com.hk/en/uploadedFiles/Citybus%20Special%20Services%20at%20Winter%20Solstice,%20Christmas%20and%20New%20Year%E2%80%99s%20Eve%20Advanced%20Afternoon%20Peak%20Departures.pdf",
@@ -31,6 +31,24 @@
     "startDate": "2026-12-22T00:00:00.000Z",
     "endDate": "2027-01-01T15:59:59.000Z",
     "url": "https://www.citybus.com.hk/home/default.aspx?intLangID=2",
+    "probability": 1,
+    "enableLinkInIos": true,
+    "isShown": true
+  },
+  {
+    "id": "2026-12-22_Winter-Solstice-MTR",
+    "icon": "info",
+    "content": {
+      "zh": ["2026-12-22 港鐵冬至、聖誕及新年期間服務安排"],
+      "en": ["2026-12-22 MTR Service Arrangement during Winter Solstice, Christmas & New Year"]
+    },
+    "link": {
+      "zh": "https://www.mtr.com.hk/archive/ch/pdf/traffic-news/service-enhancement_-Xmas-New-Year-2026-Msg1-ch.pdf",
+      "en": "https://www.mtr.com.hk/archive/ch/pdf/traffic-news/service-enhancement_-Xmas-New-Year-2026-Msg1-en.pdf"
+    },
+    "startDate": "2026-12-22T00:00:00.000Z",
+    "endDate": "2027-01-03T17:59:59.000Z",
+    "url": "https://tnews.mtr.com.hk/alert/tsi_simpletxt_title_tc.html",
     "probability": 1,
     "enableLinkInIos": true,
     "isShown": true
