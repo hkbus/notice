@@ -1,5 +1,23 @@
 [
   {
+    "id": "2027-01-03_Bus-Fare-Increase",
+    "icon": "info",
+    "content": {
+      "zh": ["2027-01-03 巴士加價"],
+      "en": ["2027-01-03 Bus Fare Increase"]
+    },
+    "link": {
+      "zh": "https://notice.hkbus.app/newfare20270103.html",
+      "en": "https://notice.hkbus.app/newfare20270103.html"
+    },
+    "startDate": "2027-01-01T14:00:00.000Z",
+    "endDate": "2027-01-31T15:59:59.000Z",
+    "url": "https://notice.hkbus.app/newfare20270103.html",
+    "probability": 1,
+    "enableLinkInIos": true,
+    "isShown": true
+  },
+  {
     "id": "2026-12-31_New-Year-s-Eve-TD",
     "icon": "info",
     "content": {
@@ -11,7 +29,7 @@
       "en": "https://www.td.gov.hk/filemanager/en/content_13/TDN_NY%20Eve%202026_Eng%20v2.pdf#page=11"
     },
     "startDate": "2026-12-28T16:00:00.000Z",
-    "endDate": "2027-01-01T15:59:59.000Z",
+    "endDate": "2027-01-01T13:59:59.000Z",
     "url": "https://www.td.gov.hk/tc/traffic_notices/index_id_90639.html",
     "probability": 1,
     "enableLinkInIos": true,
@@ -29,7 +47,7 @@
       "en": "https://kmb.hk/storage/files/乘客通告︰除夕加強服務.pdf"
     },
     "startDate": "2026-12-31T12:00:00.000Z",
-    "endDate": "2027-01-01T15:59:59.000Z",
+    "endDate": "2027-01-01T13:59:59.000Z",
     "url": "https://kmb.hk/news_detail.html?id=1528&year=2026",
     "probability": 1,
     "enableLinkInIos": true,
@@ -47,7 +65,7 @@
       "en": "https://www.citybus.com.hk/en/uploadedFiles/Citybus Special Services for New Years Eve 2027.pdf"
     },
     "startDate": "2026-12-31T12:00:00.000Z",
-    "endDate": "2027-01-01T15:59:59.000Z",
+    "endDate": "2027-01-01T13:59:59.000Z",
     "url": "https://www.citybus.com.hk/home/default.aspx?intLangID=2",
     "probability": 1,
     "enableLinkInIos": true,
@@ -65,44 +83,8 @@
       "en": "https://kmb.hk/storage/files/乘客通告︰迪士尼樂園除夕特別日子加開服務.pdf"
     },
     "startDate": "2026-12-31T12:00:00.000Z",
-    "endDate": "2027-01-01T15:59:59.000Z",
+    "endDate": "2027-01-01T13:59:59.000Z",
     "url": "https://kmb.hk/news_detail.html?id=1528&year=2026",
-    "probability": 1,
-    "enableLinkInIos": true,
-    "isShown": true
-  },
-  {
-    "id": "2026-12-31_New-Year-s-Eve-KMB-and-LWB",
-    "icon": "info",
-    "content": {
-      "zh": ["九巴及龍運除夕下午繁忙時間服務安排"],
-      "en": ["KMB & Long Win Bus Afternoon Peak Service Arrangement on New Year's Eve"]
-    },
-    "link": {
-      "zh": "https://kmb.hk/storage/files/乘客通告︰除夕特別服務安排.pdf",
-      "en": "https://kmb.hk/storage/files/乘客通告︰除夕特別服務安排.pdf"
-    },
-    "startDate": "2026-12-28T16:00:00.000Z",
-    "endDate": "2026-12-31T11:59:59.000Z",
-    "url": "https://kmb.hk/news_detail.html?id=1528&year=2026",
-    "probability": 1,
-    "enableLinkInIos": true,
-    "isShown": true
-  },
-  {
-    "id": "2026-12-31_New-Year-s-Eve-CTB",
-    "icon": "info",
-    "content": {
-      "zh": ["城巴除夕下午繁忙時段班次提早開出"],
-      "en": ["Citybus' Advanced Afternoon Peak Departures on New Year's Eve"]
-    },
-    "link": {
-      "zh": "https://www.citybus.com.hk/en/uploadedFiles/Citybus%20Special%20Services%20at%20Winter%20Solstice,%20Christmas%20and%20New%20Year%E2%80%99s%20Eve%20Advanced%20Afternoon%20Peak%20Departures.pdf",
-      "en": "https://www.citybus.com.hk/en/uploadedFiles/Citybus%20Special%20Services%20at%20Winter%20Solstice,%20Christmas%20and%20New%20Year%E2%80%99s%20Eve%20Advanced%20Afternoon%20Peak%20Departures.pdf"
-    },
-    "startDate": "2026-12-28T16:00:00.000Z",
-    "endDate": "2026-12-31T11:59:59.000Z",
-    "url": "https://www.citybus.com.hk/home/default.aspx?intLangID=2",
     "probability": 1,
     "enableLinkInIos": true,
     "isShown": true
@@ -115,8 +97,8 @@
       "en": ["MTR Service Arrangement during New Year"]
     },
     "link": {
-      "zh": "https://www.mtr.com.hk/archive/ch/pdf/traffic-news/service-enhancement_-Xmas-New-Year-2026-Msg2-ch.pdf",
-      "en": "https://www.mtr.com.hk/archive/ch/pdf/traffic-news/service-enhancement_-Xmas-New-Year-2026-Msg2-en.pdf"
+      "zh": "https://www.mtr.com.hk/archive/ch/pdf/traffic-news/service-enhancement_-Xmas-New-Year-2026-Msg3-ch.pdf",
+      "en": "https://www.mtr.com.hk/archive/ch/pdf/traffic-news/service-enhancement_-Xmas-New-Year-2026-Msg3-en.pdf"
     },
     "startDate": "2026-12-28T16:00:00.000Z",
     "endDate": "2027-01-03T17:59:59.000Z",
@@ -151,12 +133,12 @@
         "香港巴士大典: 2026 年巴士路線改動列表"
       ],
       "en": [
-        "Hong Kong Buses Wiki: List of bus route changes in 2026"
+        "Hong Kong Buses Wiki: List of bus route changes in 2026 (Chinese)"
       ]
     },
     "link": {
       "zh": "https://antifandom.com/hkbus/wiki/2026%E5%B9%B4%E5%B7%B4%E5%A3%AB%E8%B7%AF%E7%B7%9A%E6%94%B9%E5%8B%95%E5%88%97%E8%A1%A8",
-      "en": "https://antifandom.com/hongkongbuses/wiki/List_of_bus_route_changes_in_2026"
+      "en": "https://antifandom.com/hkbus/wiki/2026%E5%B9%B4%E5%B7%B4%E5%A3%AB%E8%B7%AF%E7%B7%9A%E6%94%B9%E5%8B%95%E5%88%97%E8%A1%A8"
     },
     "startDate": "2026-01-01T00:00:00.000Z",
     "endDate": "2027-02-01T00:00:00.000Z",
@@ -172,12 +154,12 @@
         "香港巴士大典: 2027 年巴士路線改動列表"
       ],
       "en": [
-        "Hong Kong Buses Wiki: List of bus route changes in 2027"
+        "Hong Kong Buses Wiki: List of bus route changes in 2027 (Chinese Only)"
       ]
     },
     "link": {
       "zh": "https://antifandom.com/hkbus/wiki/2027%E5%B9%B4%E5%B7%B4%E5%A3%AB%E8%B7%AF%E7%B7%9A%E6%94%B9%E5%8B%95%E5%88%97%E8%A1%A8",
-      "en": "https://antifandom.com/hongkongbuses/wiki/List_of_bus_route_changes_in_2027"
+      "en": "https://antifandom.com/hkbus/wiki/2027%E5%B9%B4%E5%B7%B4%E5%A3%AB%E8%B7%AF%E7%B7%9A%E6%94%B9%E5%8B%95%E5%88%97%E8%A1%A8"
     },
     "startDate": "2027-01-01T00:00:00.000Z",
     "endDate": "2028-02-01T00:00:00.000Z",
