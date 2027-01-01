@@ -18,19 +18,19 @@
     "isShown": true
   },
   {
-    "id": "2026-12-31_New-Year-s-Eve-TD",
+    "id": "2027-01-03_Walk-for-Millions",
     "icon": "info",
     "content": {
-      "zh": ["運輸署公告：2026 年除夕及 2027 年元旦的特別交通及運輸安排"],
-      "en": ["Transport Department Notice: Special Traffic and Transport Arrangements for New Year’s Eve 2026 and New Year’s Day 2027"]
+      "zh": ["運輸署公告：為配合於 2027 年 1 月 3 日舉行的「2026/2027 年度港島、九龍區百萬行」而實施的特別交通及運輸安排"],
+      "en": ["Transport Department Notice: Special Traffic and Transport Arrangements for Hong Kong and Kowloon Walk for Millions 2026/2027 on 3 January 2027"]
     },
     "link": {
-      "zh": "https://www.td.gov.hk/filemanager/en/content_13/TDN_NY%20Eve%202026_Chi.pdf#page=11",
-      "en": "https://www.td.gov.hk/filemanager/en/content_13/TDN_NY%20Eve%202026_Eng%20v2.pdf#page=11"
+      "zh": "https://www.td.gov.hk/filemanager/en/content_13/270103_TDN_Community%20Chest%20Walk_Full%20Chi.pdf",
+      "en": "https://www.td.gov.hk/filemanager/en/content_13/270103_TDN_Community%20Chest%20Walk_Full%20Eng.pdf"
     },
-    "startDate": "2026-12-28T16:00:00.000Z",
-    "endDate": "2027-01-01T13:59:59.000Z",
-    "url": "https://www.td.gov.hk/tc/traffic_notices/index_id_90639.html",
+    "startDate": "2026-01-01T14:25:00.000Z",
+    "endDate": "2027-01-03T09:59:59.000Z",
+    "url": "https://www.td.gov.hk/tc/traffic_notices/index_id_90653.html",
     "probability": 1,
     "enableLinkInIos": true,
     "isShown": true
