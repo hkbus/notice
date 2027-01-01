@@ -36,60 +36,6 @@
     "isShown": true
   },
   {
-    "id": "2026-12-31_New-Year-s-Eve-KMB-and-LWB-2",
-    "icon": "info",
-    "content": {
-      "zh": ["九巴除夕深宵及通宵服務安排"],
-      "en": ["KMB Late-night & Overnight Service Arrangements for New Year's Eve"]
-    },
-    "link": {
-      "zh": "https://kmb.hk/storage/files/乘客通告︰除夕加強服務.pdf",
-      "en": "https://kmb.hk/storage/files/乘客通告︰除夕加強服務.pdf"
-    },
-    "startDate": "2026-12-31T12:00:00.000Z",
-    "endDate": "2027-01-01T13:59:59.000Z",
-    "url": "https://kmb.hk/news_detail.html?id=1528&year=2026",
-    "probability": 1,
-    "enableLinkInIos": true,
-    "isShown": true
-  },
-  {
-    "id": "2026-12-31_New-Year-s-Eve-CTB-2",
-    "icon": "info",
-    "content": {
-      "zh": ["城巴跨年特別服務"],
-      "en": ["Citybus Special Services for New Years Eve"]
-    },
-    "link": {
-      "zh": "https://www.citybus.com.hk/en/uploadedFiles/Citybus Special Services for New Years Eve 2027.pdf",
-      "en": "https://www.citybus.com.hk/en/uploadedFiles/Citybus Special Services for New Years Eve 2027.pdf"
-    },
-    "startDate": "2026-12-31T12:00:00.000Z",
-    "endDate": "2027-01-01T13:59:59.000Z",
-    "url": "https://www.citybus.com.hk/home/default.aspx?intLangID=2",
-    "probability": 1,
-    "enableLinkInIos": true,
-    "isShown": true
-  },
-  {
-    "id": "2026-12-31_New-Year-s-Eve-KMB-and-LWB-3",
-    "icon": "info",
-    "content": {
-      "zh": ["龍運除夕迪士尼樂園服務安排"],
-      "en": ["Long Win Bus Disleyland Service Arrangements for New Year's Eve"]
-    },
-    "link": {
-      "zh": "https://kmb.hk/storage/files/乘客通告︰迪士尼樂園除夕特別日子加開服務.pdf",
-      "en": "https://kmb.hk/storage/files/乘客通告︰迪士尼樂園除夕特別日子加開服務.pdf"
-    },
-    "startDate": "2026-12-31T12:00:00.000Z",
-    "endDate": "2027-01-01T13:59:59.000Z",
-    "url": "https://kmb.hk/news_detail.html?id=1528&year=2026",
-    "probability": 1,
-    "enableLinkInIos": true,
-    "isShown": true
-  },
-  {
     "id": "2026-12-31_New-Year-MTR",
     "icon": "info",
     "content": {
@@ -164,27 +110,6 @@
     "startDate": "2027-01-01T00:00:00.000Z",
     "endDate": "2028-02-01T00:00:00.000Z",
     "url": "https://hkbus.fandom.com/wiki/2027%E5%B9%B4%E5%B7%B4%E5%A3%AB%E8%B7%AF%E7%B7%9A%E6%94%B9%E5%8B%95%E5%88%97%E8%A1%A8",
-    "enableLinkInIos": true,
-    "isShown": true
-  },
-  {
-    "id": "2026-04-03_2-Scheme",
-    "icon": "info",
-    "content": {
-      "zh": [
-        "1823：「兩蚊兩折」收費是如何計算？"
-      ],
-      "en": [
-        "1823: How is the \"$2 Flat Rate or 80 % Off\" fare calculated?"
-      ]
-    },
-    "link": {
-      "zh": "https://www.1823.gov.hk/tc/faq/how-to-calculate-the-fares-under-the-2-flat-rate-cum-80-per-cent-discount",
-      "en": "https://www.1823.gov.hk/en/faq/how-to-calculate-the-fares-under-the-2-flat-rate-cum-80-per-cent-discount"
-    },
-    "startDate": "2026-03-30T00:00:00.000Z",
-    "endDate": "2027-01-01T00:00:00.000Z",
-    "url": "https://www.1823.gov.hk/tc/faq/how-to-calculate-the-fares-under-the-2-flat-rate-cum-80-per-cent-discount",
     "enableLinkInIos": true,
     "isShown": true
   },
